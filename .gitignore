@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+extract_images/
+extract_images_v1/
+results/
+weights/
+*.ply
+!examples/*.png
